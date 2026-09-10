@@ -7,3 +7,7 @@
 - [Liaison](liaison)
 - [Logistics](logistics)
 - [Staff](staff)
+- [Setup: the course](setup)
+- [Setup: roster and links](setup-people)
+- [Setup: race week and after](setup-race-week)
+- [Making it yours](setup-ideas)
